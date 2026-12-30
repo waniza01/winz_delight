@@ -26,4 +26,5 @@ export const paymentAccountsInput = z.object({
 });
 
 export type Settings = z.output<typeof settingsInput>;
+export type SettingsFormValues = z.input<typeof settingsInput>;
 export type PaymentAccount = z.output<typeof paymentAccount>;

@@ -6,4 +6,7 @@ import { defineConfig } from 'vite';
 export default defineConfig({
   plugins: [react(), tailwindcss(), cloudflare()],
   resolve: { tsconfigPaths: true },
+  server: {
+    fs: { deny: ['.env*', '*.{crt,pem}', '**/.git/**', '.dev.vars*', '.local-admin.json'] },
+  },
 });
