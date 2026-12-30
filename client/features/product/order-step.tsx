@@ -15,7 +15,7 @@ type Props = {
 export const OrderStep = ({ product, choices, onChange, whatsappNumber }: Props) => (
   <div className="flex flex-col gap-10 md:flex-row md:gap-16">
     <div className="flex min-w-0 flex-col gap-5 md:flex-1">
-      <h1 className="display-title text-[44px] leading-none">Send your order</h1>
+      <h1 className="title-page">Send your order</h1>
       <div className="flex items-center gap-4">
         <Photo
           media={product.cover}

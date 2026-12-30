@@ -19,9 +19,9 @@ export const DetailsStep = ({ product, choices, onChange, onContinue }: Props) =
   return (
     <div className="flex min-w-0 flex-col gap-5.5 md:flex-1">
       <div className="flex flex-col gap-2">
-        <h1 className="display-title text-[clamp(42px,4.6vw,58px)] leading-none">{title}</h1>
+        <h1 className="title-page">{title}</h1>
         <p className="flex flex-wrap items-baseline gap-x-3">
-          <span className="text-2xl font-medium">{current}</span>
+          <span className="text-large font-medium">{current}</span>
           {original && <s className="text-faded">{original}</s>}
           {promotion && (
             <span className="text-(--price)">

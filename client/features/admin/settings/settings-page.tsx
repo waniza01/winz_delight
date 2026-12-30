@@ -18,7 +18,6 @@ import { sessionQuery, settingsQuery, useAction } from '../admin-queries';
 import { PageTitle } from '../page-title';
 
 const panelClass = 'flex min-w-0 flex-col gap-4 rounded-xl bg-white p-6';
-const panelTitle = 'display-title text-[30px] leading-tight font-semibold';
 const showSaved = () => notify('Saved');
 
 const accountsForm = z.object({
@@ -49,7 +48,7 @@ const ShopPanel = ({ settings }: { settings: Settings }) => {
       onSubmit={handleSubmit((input) => save(input).catch(() => undefined))}
       className={panelClass}
     >
-      <h2 className={panelTitle}>Shop and contact</h2>
+      <h2 className="title-panel">Shop and contact</h2>
       <TextField label="Shop name" error={errors.shopName?.message} {...register('shopName')} />
       <TextField
         label="WhatsApp number for orders"
@@ -76,7 +75,7 @@ const ShopPanel = ({ settings }: { settings: Settings }) => {
           <div className="flex items-center justify-between gap-3">
             <p className="leading-snug">
               <span className="block font-medium">Show payment accounts on the order page</span>
-              <span className="block text-[15px] text-muted">
+              <span className="block text-small text-muted">
                 When off, you send them yourself on WhatsApp. This is safer.
               </span>
             </p>
@@ -122,7 +121,7 @@ const AccountsPanel = ({ accounts }: Pick<AccountsForm, 'accounts'>) => {
       onSubmit={handleSubmit((input) => save(input).catch(() => undefined))}
       className={panelClass}
     >
-      <h2 className={panelTitle}>Payment accounts</h2>
+      <h2 className="title-panel">Payment accounts</h2>
       {rows.fields.map((row, index) => (
         <fieldset key={row.id} className="flex flex-col gap-2.5 border-t border-rose pt-3.5">
           <div className="grid gap-2.5 sm:grid-cols-3">

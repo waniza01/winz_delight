@@ -36,9 +36,7 @@ export const AdminLayout = () => {
         aria-label="Admin"
         className="flex flex-wrap content-start gap-1 bg-blush px-4 py-5 md:w-[220px] md:flex-none md:flex-col md:flex-nowrap md:py-6"
       >
-        <p className="w-full px-3.5 pb-3 display-title text-[28px] leading-tight font-semibold">
-          Winz Delight
-        </p>
+        <p className="w-full px-3.5 pb-3 title-panel">Winz Delight</p>
         {links.map(({ to, label }) => (
           <NavLink
             key={to}

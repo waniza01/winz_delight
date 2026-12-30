@@ -32,7 +32,7 @@ const startingChoices: Choices = {
   card: '',
 };
 
-const legendClass = 'display-title pb-3 text-3xl leading-tight';
+const legendClass = 'title-panel pb-3';
 
 const colourOptions = builderColours.map(({ name, swatch }) => ({
   value: name,
@@ -78,9 +78,7 @@ export const BuilderPage = () => {
       <Link to="/" className="inline-block leading-[52px]">
         &larr; {settings.shopName}
       </Link>
-      <h1 className="mt-1 mb-7 display-title text-[clamp(42px,5.4vw,68px)] leading-none">
-        Make your own basket or bouquet
-      </h1>
+      <h1 className="mt-1 mb-7 title-page">Make your own basket or bouquet</h1>
       <div className="flex flex-col items-start gap-10 md:flex-row md:gap-16">
         <div className="flex w-full min-w-0 flex-col gap-9 md:flex-[1.7]">
           <ChoiceChips
@@ -129,9 +127,7 @@ export const BuilderPage = () => {
           />
         </div>
         <div className="flex w-full min-w-0 flex-col gap-4.5 rounded-lg bg-blush p-5 md:flex-1 md:p-8">
-          <h2 className="display-title text-[34px] leading-tight">
-            Your {choices.kind.toLowerCase()}
-          </h2>
+          <h2 className="title-panel">Your {choices.kind.toLowerCase()}</h2>
           <SelectField
             label="Occasion"
             value={choices.occasion}
@@ -154,7 +150,7 @@ export const BuilderPage = () => {
             onChange={({ target }) => change({ card: target.value })}
           />
           <MessagePreview number={settings.whatsappNumber} message={describe(choices)} />
-          <p className="text-base text-muted">We reply with the final price before you pay.</p>
+          <p className="text-muted">We reply with the final price before you pay.</p>
         </div>
       </div>
     </div>

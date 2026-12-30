@@ -61,7 +61,7 @@ const PromotionRow = ({ promotion, isSelected, onSelect, onSwitch }: RowProps) =
       type="button"
       aria-pressed={isSelected}
       onClick={onSelect}
-      className="flex min-w-0 flex-1 items-center gap-3 p-2 text-left text-[15px] leading-snug"
+      className="flex min-w-0 flex-1 items-center gap-3 p-2 text-left text-small leading-snug"
     >
       <span
         aria-hidden="true"
@@ -69,7 +69,7 @@ const PromotionRow = ({ promotion, isSelected, onSelect, onSwitch }: RowProps) =
         style={{ backgroundColor: promotionThemes[promotion.themeKey].colours.swatch }}
       />
       <span className="min-w-0">
-        <span className="block text-[17px] font-medium">{promotion.name}</span>
+        <span className="block text-body font-medium">{promotion.name}</span>
         <span className="block">
           {[describeDiscount(promotion), describeLength(promotion)].filter(Boolean).join(', ')}
         </span>
@@ -120,7 +120,7 @@ export const PromotionsPage = () => {
         product, the one you switched on last is used.
       </p>
       <div className="flex flex-col items-start gap-6 lg:flex-row">
-        <ul className="flex w-full flex-col gap-2.5 lg:w-[310px] lg:flex-none">
+        <ul className="grid w-full auto-rows-fr gap-2.5 lg:w-[310px] lg:flex-none">
           {promotions.map((promotion) => (
             <PromotionRow
               key={promotion.id}

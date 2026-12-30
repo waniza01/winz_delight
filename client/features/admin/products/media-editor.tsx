@@ -57,7 +57,7 @@ export const MediaEditor = ({ productId, media }: { productId: number; media: Me
 
   return (
     <section aria-label="Photos and videos" className="flex flex-col gap-2.5">
-      <h2 className="text-[15px] font-medium">Photos and videos</h2>
+      <h2 className="field-label">Photos and videos</h2>
       <div className="grid grid-cols-3 gap-2.5 sm:grid-cols-4">
         {media.map((item, index) => (
           <button
@@ -73,7 +73,7 @@ export const MediaEditor = ({ productId, media }: { productId: number; media: Me
           >
             <Photo media={item} sizes="160px" className="absolute inset-0 size-full" />
             {(index === 0 || item.kind === 'video') && (
-              <span className="absolute bottom-1.5 left-1.5 rounded-full bg-ink px-2.5 text-[13px] leading-6 font-medium text-white">
+              <span className="absolute bottom-1.5 left-1.5 rounded-full bg-ink px-2.5 text-tiny leading-6 font-medium text-white">
                 {index === 0 ? 'Cover' : 'Video'}
               </span>
             )}
@@ -82,7 +82,7 @@ export const MediaEditor = ({ productId, media }: { productId: number; media: Me
         {progress ? (
           <p
             role="status"
-            className="grid aspect-4/5 place-items-center rounded-md bg-blush p-2 text-center text-[15px]"
+            className="grid aspect-4/5 place-items-center rounded-md bg-blush p-2 text-center text-small"
           >
             Uploading {progress}
           </p>

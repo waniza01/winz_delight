@@ -12,7 +12,7 @@ type Props = {
 export const FileButton = ({ children, accept, onPick, isMultiple = false, className }: Props) => (
   <label
     className={classNames(
-      'grid min-h-11 cursor-pointer place-items-center rounded-md border-[1.5px] border-dashed border-berry bg-white p-3 text-center text-[15px] leading-tight font-medium text-berry focus-within:outline-2 focus-within:outline-berry',
+      'grid min-h-11 cursor-pointer place-items-center rounded-md border-[1.5px] border-dashed border-berry bg-white p-3 text-center text-small leading-tight font-medium text-berry focus-within:outline-2 focus-within:outline-berry',
       className,
     )}
   >

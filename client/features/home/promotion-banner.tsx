@@ -36,15 +36,13 @@ export const PromotionBanner = ({ promotion, photo }: NonNullable<Home['banner']
           <p
             lang="ur"
             dir="rtl"
-            className="font-urdu text-[clamp(44px,5vw,62px)] leading-[2.1] font-medium text-(--greeting)"
+            className="font-urdu text-page leading-[2.1] font-medium text-(--greeting)"
           >
             {greeting}
           </p>
-          <h2 className="display-title text-[clamp(34px,4vw,50px)] leading-[1.05]">
-            {promotion.bannerText}
-          </h2>
+          <h2 className="title-section">{promotion.bannerText}</h2>
           {promotion.endsAt !== null && (
-            <p className="text-lg">Until {formatDay(lastDayBefore(promotion.endsAt))}</p>
+            <p className="text-lead">Until {formatDay(lastDayBefore(promotion.endsAt))}</p>
           )}
         </div>
       </div>

@@ -14,7 +14,7 @@ export const PaymentAccounts = () => {
 
   return (
     <section className="flex min-w-0 flex-col md:flex-1">
-      <h2 className="mb-2 display-title text-[34px] leading-tight">Pay after we confirm</h2>
+      <h2 className="mb-2 title-panel">Pay after we confirm</h2>
       <p className="mb-4 text-muted">
         {accounts.length > 0
           ? 'Use any of these accounts, then send the payment screenshot in the same WhatsApp chat.'
@@ -22,8 +22,8 @@ export const PaymentAccounts = () => {
       </p>
       {accounts.map(({ method, accountTitle, accountNumber }) => (
         <div key={accountNumber} className="flex items-center gap-3 border-t border-rose py-4">
-          <p className="min-w-0 flex-1 text-base wrap-anywhere">
-            <span className="block text-[17px] font-medium">{method}</span>
+          <p className="min-w-0 flex-1 wrap-anywhere">
+            <span className="block font-medium">{method}</span>
             <span className="block text-muted">{accountTitle}</span>
             <span className="block text-muted">{accountNumber}</span>
           </p>

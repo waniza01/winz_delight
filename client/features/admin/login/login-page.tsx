@@ -44,7 +44,7 @@ export const LoginPage = () => {
       <title>Admin | Winz Delight</title>
       <form onSubmit={submit} noValidate className="flex w-full max-w-[400px] flex-col gap-4.5">
         <div>
-          <h1 className="display-title text-[46px] leading-tight">Winz Delight</h1>
+          <h1 className="title-screen">Winz Delight</h1>
           <p className="mt-1.5 text-muted">Sign in to add products and change offers.</p>
         </div>
         <TextField

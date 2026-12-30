@@ -10,8 +10,8 @@ const looks = {
 } as const;
 
 const sizes = {
-  regular: 'min-h-[50px] px-7 text-base',
-  small: 'min-h-11 px-4 text-[15px]',
+  regular: 'min-h-[50px] px-7 text-body',
+  small: 'min-h-11 px-4 text-small',
 } as const;
 
 type Look = { look?: keyof typeof looks; size?: keyof typeof sizes };
@@ -42,12 +42,5 @@ export const ButtonAnchor = ({ look, size, className, ...props }: ComponentProps
 );
 
 export const TextButton = ({ className, ...props }: ComponentProps<'button'>) => (
-  <button
-    type="button"
-    className={classNames(
-      'min-h-11 font-medium text-wine underline underline-offset-[5px]',
-      className,
-    )}
-    {...props}
-  />
+  <button type="button" className={classNames('min-h-11 action-link', className)} {...props} />
 );

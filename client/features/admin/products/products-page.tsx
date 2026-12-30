@@ -70,9 +70,9 @@ export const ProductsPage = () => {
         </p>
       ) : (
         <div className="relative overflow-x-auto rounded-xl bg-white">
-          <table className="w-full min-w-[820px] text-left text-base">
+          <table className="w-full min-w-[820px] text-left">
             <thead>
-              <tr className="text-[15px] text-muted">
+              <tr className="text-small text-muted">
                 {headings.map((heading) => (
                   <th key={heading} scope="col" className="px-3.5 py-3 font-medium">
                     {heading || <span className="sr-only">Edit</span>}
@@ -107,7 +107,7 @@ export const ProductsPage = () => {
                     <Link
                       to={`/admin/products/${product.id}`}
                       aria-label={`Edit ${product.title}`}
-                      className="inline-block leading-11 font-medium text-wine underline"
+                      className="inline-block action-link leading-11"
                     >
                       Edit
                     </Link>

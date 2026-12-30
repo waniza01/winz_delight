@@ -31,7 +31,7 @@ export const ProductPage = () => {
     <div style={promotion ? themeStyle(promotion.themeKey) : undefined}>
       <title>{`${product.title} | ${settings.shopName}`}</title>
       {promotion?.bannerText && (
-        <p className="bg-(--surface) px-5 py-2.5 text-center text-base text-(--ink)">
+        <p className="bg-(--surface) px-5 py-2.5 text-center text-(--ink)">
           {promotion.bannerText}
         </p>
       )}

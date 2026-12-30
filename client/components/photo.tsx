@@ -17,7 +17,7 @@ export const Photo = ({ media, alt = '', sizes, className, isPriority = false }:
         role={alt ? 'img' : undefined}
         aria-label={alt || undefined}
         className={classNames(
-          'grid place-items-center bg-blush font-display text-2xl text-outline',
+          'grid place-items-center bg-blush font-display text-large text-outline',
           className,
         )}
       >

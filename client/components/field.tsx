@@ -5,11 +5,11 @@ type Shared = { label: ReactNode; hint?: string; error?: string };
 
 const FieldShell = ({ label, hint, error, children }: Shared & { children: ReactNode }) => (
   <label className="flex min-w-0 flex-col gap-1.5">
-    <span className="text-[15px] font-medium">{label}</span>
+    <span className="field-label">{label}</span>
     {children}
-    {hint && !error && <span className="text-[15px] text-muted">{hint}</span>}
+    {hint && !error && <span className="text-small text-muted">{hint}</span>}
     {error && (
-      <span role="alert" className="text-[15px] text-wine">
+      <span role="alert" className="text-small text-wine">
         {error}
       </span>
     )}

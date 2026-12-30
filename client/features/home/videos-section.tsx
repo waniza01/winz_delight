@@ -18,7 +18,7 @@ export const VideosSection = ({ videos }: { videos: Home['videos'] }) => (
             sizes="(min-width: 768px) 230px, 32vw"
             className="aspect-[9/14] w-full rounded-photo"
           />
-          <figcaption className="text-base leading-snug">{title}</figcaption>
+          <figcaption className="leading-snug">{title}</figcaption>
         </figure>
       ))}
     </div>

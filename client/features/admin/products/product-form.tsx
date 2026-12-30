@@ -96,7 +96,7 @@ export const ProductForm = ({ values, categories, submitLabel, onSubmit }: Props
         )}
       />
       <fieldset className="flex flex-col gap-3">
-        <legend className="pb-2 text-[15px] font-medium">Sizes with their own price</legend>
+        <legend className="pb-2 field-label">Sizes with their own price</legend>
         {sizes.fields.map((size, index) => (
           <div key={size.id} className="grid grid-cols-[1fr_1fr_auto] items-end gap-2.5">
             <TextField

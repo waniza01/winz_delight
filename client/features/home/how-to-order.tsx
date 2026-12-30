@@ -16,11 +16,11 @@ const steps = [
 export const HowToOrder = () => (
   <section id="how-to-order" className="bg-ink text-blush">
     <div className="page-width flex flex-col gap-7 pt-12 pb-10 md:pt-20 md:pb-14">
-      <h2 className="display-title text-[clamp(36px,4.4vw,56px)] leading-[1.05]">How to order</h2>
+      <h2 className="title-section">How to order</h2>
       <ol className="grid gap-x-11 gap-y-6 md:grid-cols-3">
         {steps.map(({ title, text }, index) => (
-          <li key={title}>
-            <h3 className="mb-1.5 text-xl font-medium">
+          <li key={title} className="row-span-2 grid grid-rows-subgrid gap-y-1.5">
+            <h3 className="text-lead font-medium">
               {index + 1}. {title}
             </h3>
             <p>{text}</p>

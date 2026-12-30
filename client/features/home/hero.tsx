@@ -1,13 +1,8 @@
 import { ButtonLink } from '@client/components/button';
 import { Photo } from '@client/components/photo';
-import { classNames } from '@client/lib/class-names';
 import type { Category, ProductCardData } from '@client/lib/queries';
 
-const columnHeights = [
-  'h-[clamp(210px,37vw,480px)]',
-  'h-[clamp(180px,31vw,400px)]',
-  'h-[clamp(230px,41vw,530px)]',
-];
+const shownCategories = 3;
 
 type Props = { categories: Category[]; products: ProductCardData[] };
 
@@ -17,10 +12,8 @@ const coverOf = (products: ProductCardData[], categoryId: number) =>
 export const Hero = ({ categories, products }: Props) => (
   <section className="page-width flex flex-col-reverse items-center gap-8 pt-4 pb-12 md:flex-row md:gap-16 md:pt-7 md:pb-20">
     <div className="flex w-full flex-col items-start gap-5 md:flex-1">
-      <h1 className="display-title text-[clamp(44px,5.1vw,68px)] leading-[0.98]">
-        Cakes, bouquets and baskets, just as you imagine them
-      </h1>
-      <p className="max-w-[30em] text-lg text-muted">
+      <h1 className="title-hero">Cakes, bouquets and baskets, just as you imagine them</h1>
+      <p className="max-w-[30em] text-lead text-muted">
         Custom cakes and cupcakes baked to order, and flower, chocolate and Eid baskets filled with
         whatever you choose.
       </p>
@@ -31,16 +24,16 @@ export const Hero = ({ categories, products }: Props) => (
         </ButtonLink>
       </div>
     </div>
-    <div className="grid w-full grid-cols-3 items-end gap-2 md:flex-[1.35] md:gap-4">
-      {categories.slice(0, columnHeights.length).map(({ id, name, slug }, index) => (
+    <div className="grid w-full grid-cols-3 gap-2 md:flex-[1.35] md:gap-4">
+      {categories.slice(0, shownCategories).map(({ id, name, slug }) => (
         <a key={id} href={`#${slug}`} className="flex min-w-0 flex-col gap-2.5">
           <Photo
             media={coverOf(products, id)}
             sizes="(min-width: 768px) 220px, 32vw"
-            className={classNames('w-full rounded-photo', columnHeights[index])}
+            className="h-[clamp(210px,37vw,480px)] w-full rounded-photo"
             isPriority
           />
-          <span className="min-h-[2.5em] display-title text-[clamp(19px,2.2vw,28px)] leading-tight font-semibold">
+          <span className="display-title text-lead leading-tight font-semibold lg:text-title">
             {name}
           </span>
         </a>

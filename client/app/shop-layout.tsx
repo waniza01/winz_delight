@@ -13,12 +13,12 @@ const Header = () => {
 
   return (
     <header className="page-width flex flex-wrap items-center justify-between gap-x-8 py-3.5">
-      <Link to="/" className="display-title text-[34px] leading-12 font-semibold">
+      <Link to="/" className="display-title text-title leading-12 font-semibold">
         {settings.shopName}
       </Link>
       <nav aria-label="Main" className="-mx-5 flex no-scrollbar gap-x-6.5 overflow-x-auto px-5">
         {links.map(({ label, to }) => (
-          <Link key={to} to={to} className="text-base leading-11 whitespace-nowrap">
+          <Link key={to} to={to} className="leading-11 whitespace-nowrap">
             {label}
           </Link>
         ))}
@@ -33,8 +33,8 @@ const Footer = () => {
   return (
     <footer className="bg-ink text-blush">
       <div className="page-width">
-        <div className="flex flex-wrap items-baseline gap-x-8 gap-y-2 border-t border-white/20 py-8 text-base">
-          <span className="mr-auto display-title text-3xl font-semibold">{shopName}</span>
+        <div className="flex flex-wrap items-baseline gap-x-8 gap-y-2 border-t border-white/20 py-8">
+          <span className="mr-auto display-title text-title font-semibold">{shopName}</span>
           {whatsappNumber && (
             <a href={`https://wa.me/${whatsappNumber}`}>WhatsApp +{whatsappNumber}</a>
           )}

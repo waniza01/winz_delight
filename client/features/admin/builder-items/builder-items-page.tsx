@@ -35,19 +35,15 @@ const ItemCard = ({ item }: { item: AdminBuilderItem }) => {
   });
 
   return (
-    <li className="overflow-hidden rounded-xl bg-white">
+    <li className="row-span-4 grid grid-rows-subgrid gap-y-0 overflow-hidden rounded-xl bg-white">
       <Photo
         media={photo}
         sizes="260px"
         className={`aspect-5/4 w-full ${isAvailable ? '' : 'opacity-45'}`}
       />
-      <div className="flex items-center justify-between gap-2 py-2.5 pr-2 pl-3.5">
-        <p className="leading-snug">
-          <span className="block font-medium">{name}</span>
-          <span className="block text-[15px] text-muted">
-            {isAvailable ? 'Available' : 'Hidden'}
-          </span>
-        </p>
+      <p className="px-3.5 pt-3 leading-snug font-medium wrap-anywhere">{name}</p>
+      <div className="flex items-center justify-between pr-2.5 pb-1.5 pl-3.5 text-small text-muted">
+        {isAvailable ? 'Available' : 'Hidden'}
         <Switch
           label={`Let customers choose ${name}`}
           isOn={isAvailable}

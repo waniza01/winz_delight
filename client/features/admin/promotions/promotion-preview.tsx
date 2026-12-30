@@ -35,9 +35,7 @@ export const PromotionPreview = ({ values, isEnabled, product }: Props) => {
 
   return (
     <section aria-label="Preview" className="flex w-full max-w-[320px] flex-col gap-3.5 xl:flex-1">
-      <h2 className="display-title text-[28px] leading-tight font-semibold">
-        Preview: switched {isEnabled ? 'on' : 'off'}
-      </h2>
+      <h2 className="title-panel">Preview: switched {isEnabled ? 'on' : 'off'}</h2>
       {isEnabled && bannerText && (
         <p
           style={themeStyle(themeKey)}
@@ -56,7 +54,7 @@ export const PromotionPreview = ({ values, isEnabled, product }: Props) => {
           promotion,
         }}
       />
-      <p className="text-base text-muted">
+      <p className="text-muted">
         Nothing changes in the shop until you switch it on. Switch it off and the normal card and
         normal price come back.
       </p>

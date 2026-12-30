@@ -5,7 +5,7 @@ export const NotificationBar = () => {
   return (
     <div role="status" className="fixed inset-x-4 bottom-4 z-10 mx-auto w-fit max-w-[92vw]">
       {notification && (
-        <div className="flex items-center gap-4 rounded-xl bg-ink px-5 py-3 text-base text-white">
+        <div className="flex items-center gap-4 rounded-xl bg-ink px-5 py-3 text-white">
           <span>{notification.message}</span>
           {notification.action && (
             <button
