@@ -69,7 +69,7 @@ export const ProductsPage = () => {
             : 'No product matches. Clear the search or choose another category.'}
         </p>
       ) : (
-        <div className="overflow-x-auto rounded-xl bg-white">
+        <div className="relative overflow-x-auto rounded-xl bg-white">
           <table className="w-full min-w-[820px] text-left text-base">
             <thead>
               <tr className="text-[15px] text-muted">
