@@ -1,0 +1,75 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-canvas: #fcfaf9;
+  --color-blush: #f4eae7;
+  --color-rose: #dccfcd;
+  --color-ink: #3a2429;
+  --color-muted: #6a5055;
+  --color-faded: #75626a;
+  --color-outline: #9c898d;
+  --color-berry: #9c4a5b;
+  --color-wine: #8a3448;
+  --color-leaf: #2f6b5e;
+  --color-bubble: #e3efe3;
+  --font-display: Cormorant, 'Times New Roman', serif;
+  --font-body: Jost, 'Century Gothic', sans-serif;
+  --font-urdu: 'Noto Nastaliq Urdu', serif;
+  --radius-photo: 0.25rem;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 1rem;
+  }
+
+  body {
+    @apply bg-canvas font-body text-[17px] leading-relaxed text-ink;
+  }
+
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-berry;
+  }
+
+  button:not(:disabled),
+  [role='switch'] {
+    cursor: pointer;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@utility display-title {
+  @apply font-display font-medium tracking-[-0.01em] [font-variant-numeric:lining-nums];
+}
+
+@utility page-width {
+  @apply mx-auto w-full max-w-[1200px] px-5 md:px-10;
+}
+
+@utility section-space {
+  @apply py-12 md:py-20;
+}
+
+@utility field-control {
+  @apply min-h-12 w-full rounded-lg border-[1.5px] border-outline bg-white px-3.5 text-base text-ink;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+}
