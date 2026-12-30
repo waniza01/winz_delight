@@ -1,0 +1,5 @@
+passwordPepper=replace-with-long-random-text
+loginHashSecret=replace-with-different-long-random-text
+cloudinaryCloudName=
+cloudinaryApiKey=
+cloudinaryApiSecret=
